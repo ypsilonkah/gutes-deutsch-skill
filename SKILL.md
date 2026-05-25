@@ -1,5 +1,5 @@
 ---
-name: writing-german-text
+name: gutes-deutsch-skill
 description: Use when producing or editing German prose—E-Mails, Berichte, akademische Texte, Blogartikel, Bewerbungen, Marketingtexte—or any text a German-speaking reader will read. Also use when user submits German text for review, optimization, or stylistic feedback.
 ---
 
